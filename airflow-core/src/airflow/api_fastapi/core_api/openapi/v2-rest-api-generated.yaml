@@ -13160,6 +13160,11 @@ components:
           - type: string
           - type: 'null'
           title: Triggering User Name
+        triggered_by_user:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Triggered By User
         conf:
           anyOf:
           - additionalProperties: true
@@ -13206,6 +13211,7 @@ components:
       - state
       - triggered_by
       - triggering_user_name
+      - triggered_by_user
       - conf
       - note
       - dag_versions

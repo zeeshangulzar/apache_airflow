@@ -291,6 +291,7 @@ def get_dag_run_dict(run: DagRun):
         "state": run.state,
         "triggered_by": run.triggered_by.value if run.triggered_by else None,
         "triggering_user_name": run.triggering_user_name,
+        "triggered_by_user": run.triggered_by_user,
         "conf": run.conf,
         "note": run.note,
         "dag_versions": get_dag_versions_dict(run.dag_versions),

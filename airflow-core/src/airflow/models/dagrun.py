@@ -179,6 +179,7 @@ class DagRun(Base, LoggingMixin):
         String(512),
         nullable=True,
     )  # The user that triggered the DagRun, if applicable
+    triggered_by_user: Mapped[str | None] = mapped_column(String(512), nullable=True)
     conf: Mapped[dict[str, Any] | None] = mapped_column(
         JSON().with_variant(postgresql.JSONB, "postgresql"), nullable=True
     )

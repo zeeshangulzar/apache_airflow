@@ -101,6 +101,7 @@ class DAGRunResponse(BaseModel):
     state: DagRunState
     triggered_by: DagRunTriggeredByType | None
     triggering_user_name: str | None
+    triggered_by_user: str | None
     conf: dict | None
     note: str | None
     dag_versions: list[DagVersionResponse]
